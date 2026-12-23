@@ -46,7 +46,7 @@ An end-to-end **expected goals (xG)** pipeline on StatsBomb open data, served th
 |:---:|:---:|:---:|:---:|
 | **0.920** ROC AUC ([evaluation setup](https://github.com/Eydo99/AI-Football-Match-Analyst/blob/0cd7414dbe73b4bf67711bcfb9e135ca9aa33076/src/models/xg_model/xg_base_model.py)) | **94.0%** accuracy | **70.2%** over 1,003 matches | **1.2M** events |
 
-**xG evaluation:** The training code defaults to a 75/25 shot-level train/test split stratified by goal outcome (seed 42). [Logistic regression](https://github.com/Eydo99/AI-Football-Match-Analyst/blob/0cd7414dbe73b4bf67711bcfb9e135ca9aa33076/src/models/xg_model/xg_logistic_regression.py) is the interpretable baseline. The baseline ROC AUC is unpublished.
+The [xG evaluation script](https://github.com/Eydo99/AI-Football-Match-Analyst/blob/0cd7414dbe73b4bf67711bcfb9e135ca9aa33076/src/models/xg_model/XG_models_evaluation.py) uses a **75/25 shot-level train/test split** stratified by goal outcome (seed 42). On the committed dataset, this gives **18,323 training shots** and **6,108 test shots**. The saved XGBoost model reproduced **0.9203 ROC AUC**, and the logistic regression baseline scored **0.8181 ROC AUC** on the same test shots. The reproduction aligned the dataset’s `ball_speedmissing` column with the saved model’s `ball_speed_missing` feature.
 
 <details>
 <summary><b>How it works (click to expand)</b></summary>
