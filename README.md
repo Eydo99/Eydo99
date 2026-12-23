@@ -100,40 +100,6 @@ flowchart LR
 
 ---
 
-### 📬 [Mail Project — Full-Stack Email Client](https://github.com/Eydo99/Mail-Project)
-
-A Gmail-style mail system: **66 Java files**, **22 Angular components**, per-user JSON storage.
-
-![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-Design patterns in action: **Strategy** (8 sort orders), **Chain of Responsibility** (9 combinable filters), **Factory**, and **Command** (undo/redo for profile edits).
-
----
-
-### 🧠 [Smart Advisor — AI Course Recommender](https://github.com/nelatawy/Course-Recommender)
-
-Two interchangeable engines behind one **Strategy Pattern** interface: a **Prolog** logic engine for hard constraints (prerequisites, eligibility) and a **Google Gemini** engine for preference-based ranking, served through a REST API to a React Native app.
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Prolog](https://img.shields.io/badge/Prolog-E61B23?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
----
-
-### 🔀 [SFGLab — Signal Flow Graph Analyzer](https://github.com/Joo-Ashraf1/Control-Systems-SFG)
-
-Draw a signal flow graph in the browser and get every forward path, loop, non-touching loop combination and the simplified symbolic transfer function using **Mason's gain rule**. **26 pytest cases.**
-
-![Angular](https://img.shields.io/badge/Angular%2021-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![SymPy](https://img.shields.io/badge/SymPy-3B5526?style=flat-square&logo=sympy&logoColor=white)
-
----
-
 ### ⚙️ [OS Labs — Concurrency & Distributed Systems](https://github.com/Eydo99/OS_-Labs)
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
@@ -149,18 +115,52 @@ Draw a signal flow graph in the browser and get every forward path, loop, non-to
 
 ---
 
-### 🌳 [Algorithms & Data Structures Benchmarking](https://github.com/Eydo99/DSA-Projects)
+<details>
+<summary><b>🧰 More projects (click to expand)</b></summary>
+
+<br/>
+
+#### 📬 [Mail Project — Full-Stack Email Client](https://github.com/Eydo99/Mail-Project)
+
+A Gmail-style mail system: **66 Java files**, **22 Angular components**, per-user JSON storage.
+
+![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+Design patterns in action: **Strategy** (8 sort orders), **Chain of Responsibility** (9 combinable filters), **Factory**, and **Command** (undo/redo for profile edits).
+
+---
+
+#### 🧠 [Smart Advisor — AI Course Recommender](https://github.com/nelatawy/Course-Recommender)
+
+Two interchangeable engines behind one **Strategy Pattern** interface: a **Prolog** logic engine for hard constraints (prerequisites, eligibility) and a **Google Gemini** engine for preference-based ranking, served through a REST API to a React Native app.
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Prolog](https://img.shields.io/badge/Prolog-E61B23?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+---
+
+#### 🔀 [SFGLab — Signal Flow Graph Analyzer](https://github.com/Joo-Ashraf1/Control-Systems-SFG)
+
+Draw a signal flow graph in the browser and get every forward path, loop, non-touching loop combination and the simplified symbolic transfer function using **Mason's gain rule**. **26 pytest cases.**
+
+![Angular](https://img.shields.io/badge/Angular%2021-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![SymPy](https://img.shields.io/badge/SymPy-3B5526?style=flat-square&logo=sympy&logoColor=white)
+
+---
+
+#### 🌳 [Algorithms & Data Structures Benchmarking](https://github.com/Eydo99/DSA-Projects)
 
 Red-Black Tree vs BST, six sorting algorithms (with a JavaFX visualizer), and Prim / Kruskal / Dijkstra / DAG shortest path, all built from scratch with **70 JUnit tests** and seeded, JIT-warmed benchmarks.
 
 > On nearly-sorted input, a plain BST reached a height of **3,145** while the Red-Black Tree stayed at **30**, and inserted up to ~20x faster.
 
 ---
-
-<details>
-<summary><b>🧰 More projects (click to expand)</b></summary>
-
-<br/>
 
 | Project | Stack | What it is |
 |---|---|---|
