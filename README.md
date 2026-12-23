@@ -44,7 +44,9 @@ An end-to-end **expected goals (xG)** pipeline on StatsBomb open data, served th
 
 | 🎯 xG model | 🧮 Event classifier | 🏟️ Match prediction | 📊 Data |
 |:---:|:---:|:---:|:---:|
-| **0.920** ROC AUC | **94.0%** accuracy | **70.2%** over 1,003 matches | **1.2M** events |
+| **0.920** ROC AUC ([evaluation setup](https://github.com/Eydo99/AI-Football-Match-Analyst/blob/0cd7414dbe73b4bf67711bcfb9e135ca9aa33076/src/models/xg_model/xg_base_model.py)) | **94.0%** accuracy | **70.2%** over 1,003 matches | **1.2M** events |
+
+**xG evaluation:** The training code defaults to a 75/25 shot-level train/test split stratified by goal outcome (seed 42). [Logistic regression](https://github.com/Eydo99/AI-Football-Match-Analyst/blob/0cd7414dbe73b4bf67711bcfb9e135ca9aa33076/src/models/xg_model/xg_logistic_regression.py) is the interpretable baseline. The baseline ROC AUC is unpublished.
 
 <details>
 <summary><b>How it works (click to expand)</b></summary>
