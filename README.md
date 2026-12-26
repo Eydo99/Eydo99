@@ -180,7 +180,9 @@ Red-Black Tree vs BST, six sorting algorithms (with a JavaFX visualizer), and Pr
 
 <img src="https://skillicons.dev/icons?i=py,java,c,cpp,ts,js&perline=6" alt="Languages" /><br/>
 <img src="https://skillicons.dev/icons?i=spring,angular,flask,django,react,tailwind&perline=6" alt="Frameworks" /><br/>
-<img src="https://skillicons.dev/icons?i=pandas,numpy,docker,redis,postgres,sqlite&perline=6" alt="Data and infrastructure" /><br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" valign="middle" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" valign="middle" />
+<img src="https://skillicons.dev/icons?i=docker,redis,postgres,sqlite&perline=6" alt="Docker, Redis, PostgreSQL, and SQLite" valign="middle" /><br/>
 <img src="https://skillicons.dev/icons?i=git,linux,aws,maven,latex,arduino&perline=6" alt="Tools" />
 
 </div>
