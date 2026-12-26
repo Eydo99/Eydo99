@@ -214,8 +214,8 @@ Red-Black Tree vs BST, six sorting algorithms (with a JavaFX visualizer), and Pr
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Eydo99&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eydo99&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="./assets/stats/github-stats.svg" alt="GitHub stats" />
+<img height="170" src="./assets/stats/top-languages.svg" alt="Top languages" />
 
 </div>
 

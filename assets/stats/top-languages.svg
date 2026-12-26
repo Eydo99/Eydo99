@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="190" viewBox="0 0 330 190" role="img" aria-label="Top languages · by public code bytes">
+  <rect width="330" height="190" rx="12" fill="#1a1b27"/>
+  <text x="20" y="31" fill="#7aa2f7" font-family="system-ui, sans-serif" font-size="18" font-weight="bold">Top languages · by public code bytes</text>
+  <g fill="#c0caf5" font-family="system-ui, sans-serif" font-size="14">
+    <text x="20" y="58">Python</text>
+    <text x="310" y="58" text-anchor="end">95.2%</text>
+    <text x="20" y="82">Jupyter Notebook</text>
+    <text x="310" y="82" text-anchor="end">1.1%</text>
+    <text x="20" y="106">Cython</text>
+    <text x="310" y="106" text-anchor="end">1.0%</text>
+    <text x="20" y="130">C</text>
+    <text x="310" y="130" text-anchor="end">0.7%</text>
+    <text x="20" y="154">TypeScript</text>
+    <text x="310" y="154" text-anchor="end">0.4%</text>
+  </g>
+</svg>
