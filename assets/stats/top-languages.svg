@@ -1,16 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="330" height="190" viewBox="0 0 330 190" role="img" aria-label="Top languages · by public code bytes">
-  <rect width="330" height="190" rx="12" fill="#1a1b27"/>
-  <text x="20" y="31" fill="#7aa2f7" font-family="system-ui, sans-serif" font-size="18" font-weight="bold">Top languages · by public code bytes</text>
-  <g fill="#c0caf5" font-family="system-ui, sans-serif" font-size="14">
-    <text x="20" y="58">Python</text>
-    <text x="310" y="58" text-anchor="end">95.2%</text>
-    <text x="20" y="82">Jupyter Notebook</text>
-    <text x="310" y="82" text-anchor="end">1.1%</text>
-    <text x="20" y="106">Cython</text>
-    <text x="310" y="106" text-anchor="end">1.0%</text>
-    <text x="20" y="130">C</text>
-    <text x="310" y="130" text-anchor="end">0.7%</text>
-    <text x="20" y="154">TypeScript</text>
-    <text x="310" y="154" text-anchor="end">0.4%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="152" viewBox="0 0 300 152" role="img" aria-labelledby="title">
+  <title id="title">Most Used Languages</title>
+  <rect width="300" height="152" rx="4.5" fill="#1a1b27"/>
+  <g font-family="'Segoe UI', Ubuntu, sans-serif">
+    <text x="25" y="35" fill="#70a5fd" font-size="18" font-weight="600">Most Used Languages</text>
+    
+    <defs><clipPath id="bar"><rect x="25" y="53" width="250" height="8" rx="4"/></clipPath></defs>
+    <g clip-path="url(#bar)"><rect x="25.00" y="53" width="241.77" height="8" fill="#3572A5"/><rect x="266.77" y="53" width="2.83" height="8" fill="#DA5B0B"/><rect x="269.60" y="53" width="2.59" height="8" fill="#70a5fd"/><rect x="272.19" y="53" width="1.87" height="8" fill="#555555"/><rect x="274.06" y="53" width="0.94" height="8" fill="#3178c6"/></g>
+    <circle cx="30" cy="78" r="5" fill="#3572A5"/><text x="40" y="82" fill="#38bdae" font-size="11">Python 96.71%</text><circle cx="163" cy="78" r="5" fill="#DA5B0B"/><text x="173" y="82" fill="#38bdae" font-size="11">Jupyter Notebook 1.13%</text><circle cx="30" cy="103" r="5" fill="#70a5fd"/><text x="40" y="107" fill="#38bdae" font-size="11">Cython 1.04%</text><circle cx="163" cy="103" r="5" fill="#555555"/><text x="173" y="107" fill="#38bdae" font-size="11">C 0.75%</text><circle cx="30" cy="128" r="5" fill="#3178c6"/><text x="40" y="132" fill="#38bdae" font-size="11">TypeScript 0.38%</text>
   </g>
 </svg>
